@@ -2,12 +2,12 @@
   "comment": "This configuration file controls which llama.cpp, whisper.cpp, sd.cpp, ryzenai-llm, and FLM versions are downloaded for each backend. You can modify these values to pin specific versions without rebuilding the application.",
   "rocm-stable-runtime": "v7.2.1",
   "llamacpp": {
-    "vulkan": "b8766",
-    "rocm-stable": "b8653",
-    "rocm-preview": "b8705",
+    "vulkan": "b8893",
+    "rocm-stable": "b8893",
+    "rocm-preview": "b8895",
     "rocm-nightly": "b1238",
-    "metal": "b8884",
-    "cpu": "b8766"
+    "metal": "b8893",
+    "cpu": "b8893"
   },
   "whispercpp": {
     "cpu": "v1.8.2",
@@ -16,9 +16,9 @@
     "npu": "v1.8.2"
   },
   "sd-cpp": {
-    "cpu": "master-569-ab6afe8",
-    "rocm-stable": "master-569-ab6afe8",
-    "rocm-preview": "master-569-ab6afe8"
+    "cpu": "master-585-8d8f55a",
+    "rocm-stable": "master-585-8d8f55a",
+    "rocm-preview": "master-585-8d8f55a"
   },
   "therock": {
     "version": "7.12.0",
